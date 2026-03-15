@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/low_code_ui_mcp/__init__.py
+src/low_code_ui_mcp/__main__.py
+src/low_code_ui_mcp/instruction_builder.py
+src/low_code_ui_mcp/server.py
+src/low_code_ui_mcp.egg-info/PKG-INFO
+src/low_code_ui_mcp.egg-info/SOURCES.txt
+src/low_code_ui_mcp.egg-info/dependency_links.txt
+src/low_code_ui_mcp.egg-info/entry_points.txt
+src/low_code_ui_mcp.egg-info/requires.txt
+src/low_code_ui_mcp.egg-info/top_level.txt
